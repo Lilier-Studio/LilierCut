@@ -1,0 +1,22 @@
+name: Windows
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: choco install ffmpeg -y
+      - run: ./lilier.ps1 setup
+      - run: ./lilier.ps1 test
+      - run: ./lilier.ps1 interop
+      - run: ./lilier.ps1 build
+      - name: Check packaged editor
+        shell: pwsh
+        run: |
+          $p = Start-Process -FilePath .\dist\LilierCut\LilierCut.exe -ArgumentList '--self-test' -WindowStyle Hidden -PassThru
+          if (-not $p.WaitForExit(90000)) { throw 'Packaged self-test timed out' }
+          Get-Content "$env:TEMP/lilier-selftest.log" -ErrorAction SilentlyContinue
+          if ($p.ExitCode -ne 0) { throw "Packaged self-test failed ($($p.ExitCode))" }

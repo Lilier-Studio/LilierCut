@@ -1,0 +1,87 @@
+library,Gyan version,reference source,comparison (not a build attestation)
+amf-headers,1.5.3-1,vendor-amf-headers-AMF-headers-v1.5.3.tar.gz,upstream version only
+aom,v3.15.3-196-ge0425ecc02,gyan-aom-e0425ecc02.tar.gz,commit prefix
+aribb24,v1.0.3-5-g5e9be27,gyan-aribb24-5e9be27.tar.gz,commit prefix
+astc-encoder,5.7.1-115-gdba7cfd,gyan-astc-encoder-dba7cfd.tar.gz,commit prefix
+avisynth+,v3.7.6-82-gb5ec8855,gyan-avisynth+-b5ec8855.tar.gz,commit prefix
+cairo,1.18.6-9-g07adef44b,gyan-cairo-07adef44b.tar.gz,commit prefix
+chromaprint,1.6.2-1,gyan-chromaprint-1.6.2.tar.gz,upstream version only
+codec2,1.2.0-108-g310777b1,gyan-codec2-310777b1.tar.gz,commit prefix
+curl,curl-8_23_0-379-g9637d6b844,gyan-curl-9637d6b844.tar.gz,commit prefix
+dav1d,1.5.4-58-g39834d7f,gyan-dav1d-39834d7f.tar.gz,commit prefix
+davs2,1.7-1-gb41cf11,gyan-davs2-b41cf11.tar.gz,commit prefix
+dvdnav,7.0.0-18-g8147ccd,gyan-dvdnav-8147ccd.tar.gz,commit prefix
+dvdread,7.1.1-125-g0f30df5,gyan-dvdread-0f30df5.tar.gz,commit prefix
+ffnvcodec,n13.1.15.0-4-gf205307,gyan-ffnvcodec-f205307.tar.gz,commit prefix
+flite,v2.2-55-g6c9f20d,gyan-flite-6c9f20d.tar.gz,commit prefix
+freetype,VER-2-15-0-30-gdbb00e52,gyan-freetype-dbb00e52.tar.gz,commit prefix
+frei0r,v1.5-497-g6156f2e,gyan-frei0r-6156f2e.tar.gz,commit prefix
+fribidi,v1.0.18,vendor-fribidi-fribidi-1.0.18.tar.xz,upstream version only
+game-music-emu,0.6.3-250-g8238afd,gyan-game-music-emu-8238afd.tar.gz,commit prefix
+gsm,1.0.24-1,gyan-gsm-1.0.24.tar.gz,upstream version only
+harfbuzz,15.1.0-143-g7621b1cf,gyan-harfbuzz-7621b1cf.tar.gz,commit prefix
+ladspa-sdk,1.17-2,gyan-ladspa-sdk-1.17.tar.gz,upstream version only
+lame,4.0-1,gyan-lame-4.0.tar.gz,upstream version only
+lc3,v1.1.3-11-gf9c127f,gyan-lc3-f9c127f.tar.gz,commit prefix
+lcms2,2.20-1,gyan-lcms2-2.20.tar.gz,upstream version only
+lensfun,v0.3.2-3456-g52cf1a7b,gyan-lensfun-52cf1a7b.tar.gz,commit prefix
+libaribcaption,v1.0.0-121-g517b011,gyan-libaribcaption-517b011.tar.gz,commit prefix
+libass,0.17.5-25-g21b5a54,gyan-libass-21b5a54.tar.gz,commit prefix
+libbluray,1.5.1-6-g1398cc9,gyan-libbluray-1398cc9.tar.gz,commit prefix
+libbs2b,3.1.0,gyan-libbs2b-3.1.0.tar.gz,Debian repack only
+libcaca,0.99.beta20-8,gyan-libcaca-0.99.beta20.tar.gz,upstream version only
+libcdio-paranoia,10.2+2.0.2-2,gyan-libcdio-paranoia-10.2+2.0.2.tar.bz2,upstream version only
+libilbc,v3.0.4-346-g6adb26d4a4,gyan-libilbc-6adb26d4a4.tar.gz,commit prefix
+libjxl,v0.13-snapshot-1-g0c65c190,gyan-libjxl-0c65c190.tar.gz,commit prefix
+liblcevc-dec,4.3.1,gyan-liblcevc-dec-4.3.1.tar.gz,upstream version only
+libmodplug,0.8.9.0-5,gyan-libmodplug-0.8.9.0.tar.gz,upstream version only
+libmysofa,v1.3.1-79-g648eed0,gyan-libmysofa-648eed0.tar.gz,commit prefix
+libopencolorio,v1.0.8-961-g22dd9c4f,gyan-libopencolorio-22dd9c4f.tar.gz,commit prefix
+libplacebo,v7.387.0-66-g58dfee7,gyan-libplacebo-58dfee7.tar.gz,commit prefix
+librabbitmq,v0.18.1-1-g540e497,gyan-librabbitmq-540e497.tar.gz,commit prefix
+librist,v0.2.20-18-ga911bee,gyan-librist-a911bee.tar.gz,commit prefix
+libsoxr,0.1.3,gyan-libsoxr-0.1.3.tar.xz,upstream version only
+libssh,0.12.2-1,gyan-libssh-0.12.2.tar.xz,upstream version only
+libvo-amrwbenc,v0.1.3-7-g884dd24,gyan-libvo-amrwbenc-884dd24.tar.gz,commit prefix
+libvpl,v2.17.0-2-g412c5cf,gyan-libvpl-412c5cf.tar.gz,commit prefix
+libwebp,v1.6.0-398-g7c382bd,gyan-libwebp-7c382bd.tar.gz,commit prefix
+openal-soft,255a0e2785,gyan-openal-soft-255a0e2785.tar.gz,commit prefix
+openapv,v1.1.3.0-3-g3f02913,gyan-openapv-3f02913.tar.gz,commit prefix
+opencl-headers,v2026.05.29-11-g82f6031,gyan-opencl-headers-82f6031.tar.gz,commit prefix
+opencl-loader,v2026.05.29-9-gd0be526,gyan-opencl-loader-d0be526.tar.gz,commit prefix
+opencore-amr,0.1.6-1,gyan-opencore-amr-0.1.6.tar.gz,upstream version only
+openjpeg2,2.5.4-2,gyan-openjpeg2-2.5.4.tar.gz,upstream version only
+openmpt,libopenmpt-0.2.6774-beta20-11233-g8ec17a9c,gyan-openmpt-8ec17a9c.tar.gz,commit prefix
+opus,v1.6.1-101-g0145a624,gyan-opus-0145a624.tar.gz,commit prefix
+qrencode,v4.0.0-rc3-102-g715e29f,gyan-qrencode-715e29f.tar.gz,commit prefix
+quirc,v1.2-14-gf2e4271,gyan-quirc-f2e4271.tar.gz,commit prefix
+rav1e,p20250624-8-g31435de,gyan-rav1e-31435de.tar.gz,commit prefix
+rubberband,v4.0.0-2-ge4296ac,gyan-rubberband-e4296ac.tar.gz,commit prefix
+SDL,release-3.4.0-1837-gfda4ece27,gyan-SDL-fda4ece27.tar.gz,commit prefix
+shine,3.1.1-59-gab5e352,gyan-shine-ab5e352.tar.gz,commit prefix
+snappy,1.3.1-1,gyan-snappy-1.3.1.tar.gz,upstream version only
+speex,Speex-1.2.1-58-g09b569d,gyan-speex-09b569d.tar.gz,commit prefix
+srt,v1.5.7-25-g80e0bc4,gyan-srt-80e0bc4.tar.gz,commit prefix
+SVT-AV1,v4.3.0-139-gd0d5c7e01,gyan-SVT-AV1-d0d5c7e01.tar.gz,commit prefix
+SVT-JPEG-XS,v0.10.0-31-g2dc3564,gyan-SVT-JPEG-XS-2dc3564.tar.gz,commit prefix
+theora,v1.2.0alpha1-224-g28fd5ec,gyan-theora-28fd5ec.tar.gz,commit prefix
+twolame,0.4.0-3,gyan-twolame-0.4.0.tar.gz,upstream version only
+uavs3d,1.2,gyan-uavs3d-1.2.tar.gz,upstream version only
+vaapi,2.11.0.pre1-281-gf052e984,gyan-vaapi-f052e984.tar.gz,commit prefix
+vapoursynth,R82-2-gdfe97e09,gyan-vapoursynth-dfe97e09.tar.gz,commit prefix
+vidstab,v1.1.0-291-ge2445c4,gyan-vidstab-e2445c4.tar.gz,commit prefix
+vmaf,v3.2.1-71-ga6ed0f1,gyan-vmaf-a6ed0f1.tar.gz,commit prefix
+vorbis,v1.3.7-37-g1b75110b,gyan-vorbis-1b75110b.tar.gz,commit prefix
+vpx,v1.17.0-100-ge019cffb8,gyan-vpx-e019cffb8.tar.gz,commit prefix
+vulkan-loader,sdk-0.1.0-4138-g0b137080,gyan-vulkan-loader-0b137080.tar.gz,commit prefix
+vvenc,v1.14.0-471-ga455d51,gyan-vvenc-a455d51.tar.gz,commit prefix
+whisper,v1.9.5-334-g5922450f,gyan-whisper-5922450f.tar.gz,commit prefix
+x264,0.165.3223,vendor-x264-x264-0480cb05fa188d37ae87e8f4fd8f1aea3711f7ee.tar.bz2,r3223 0480cb0 from encoded test frame
+x265,4.3-107-g0aa41217,gyan-x265-0aa41217.tar.gz,commit prefix
+xavs2,1.4,gyan-xavs2-1.4.tar.gz,upstream version only
+xevd,v0.8.0,gyan-xevd-v0.8.0.tar.gz,upstream version only
+xeve,v0.7.1,gyan-xeve-v0.7.1.tar.gz,upstream version only
+xvidcore,1.3.7-5,gyan-xvidcore-1.3.7.tar.gz,upstream version only
+zeromq,4.3.5-5,gyan-zeromq-4.3.5.tar.gz,upstream version only
+zimg,release-3.0.6-253-g67e0603,gyan-zimg-67e0603.tar.gz,commit prefix
+zvbi,v0.2.46,gyan-zvbi-v0.2.46.tar.gz,upstream version only

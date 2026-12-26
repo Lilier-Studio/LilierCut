@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lilier Cut"
+  short_description: "用 Lilier Cut 核对并编辑当前时间轴，或生成独立工程和成片"
+  default_prompt: "请用 $lilier-cut 预演本地剪辑方案，生成可编辑工程副本。"

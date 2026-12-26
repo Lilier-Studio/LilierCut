@@ -1,0 +1,46 @@
+{
+  "openblas": {
+    "wheel": "https://files.pythonhosted.org/packages/ba/83/c1e656d795583cf2823b1b6e594e2ed0d248c341370eea5346082c404ea5/scipy_openblas64-0.3.29.0.0-py3-none-win_amd64.whl",
+    "sha256": "70f1a24c8ddea9f63755e81a607bbf9ef2296bb757a747eaa5bb4977a9917b14",
+    "matching_dll_sha256": "6547e9fb966e9773caee2755e91a8bf4d6f3a2f0eebf9646b0158f8675ea4ab5"
+  },
+  "qt": {
+    "build": "Qt 6.12.1 (x86_64-little_endian-llp64 shared (dynamic) release build; by MSVC 2022) [Python limited API run time: 3.13.2 built: 3.14.3]",
+    "mesa_url": "https://download.qt.io/development_releases/prebuilt/llvmpipe/windows/opengl32sw-64-mesa_11_2_2-signed_sha256.7z",
+    "mesa_archive_sha256": "c61f801c1760aa24b02c7a8354323cddf368b86f8f5c34b50b3b224f7d728afd",
+    "mesa_vs_wheel": {
+      "a": "b04de4541863bc7d8879040a78889c4849c1b1da2784c4630f734c146c2998ce",
+      "b": "f1bc949f81f758f4c22357cf157e30409caf104d3c6b7293c15bd27c79434b9b",
+      "all_sections_equal": true,
+      "equal_sections": [
+        ".text",
+        ".rdata",
+        ".data",
+        ".pdata",
+        ".gfids",
+        ".tls",
+        "_RDATA",
+        ".reloc"
+      ],
+      "different_sections": []
+    }
+  },
+  "directml": {
+    "nuget_url": "https://api.nuget.org/v3-flatcontainer/microsoft.ai.directml/1.15.4/microsoft.ai.directml.1.15.4.nupkg",
+    "nuget_sha256": "4e7cb7ddce8cf837a7a75dc029209b520ca0101470fcdf275c1f49736a3615b9",
+    "nuget_vs_wheel": {
+      "a": "9c9e6d822561c6c41b90e6994b3e8857cf1d66dbfb1e0c4c799c7c89b4e92da1",
+      "b": "9f7d19ab3bec5488bbcd572942c202c8ad2cd23d4f6ecf00000a2200e574b6c9",
+      "all_sections_equal": true,
+      "equal_sections": [
+        ".text",
+        ".rdata",
+        ".data",
+        ".pdata",
+        ".rsrc",
+        ".reloc"
+      ],
+      "different_sections": []
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "templates": {
+    "冷光片名": {
+      "kind": "title",
+      "entrance": "rise",
+      "intro": 16,
+      "style": "ice"
+    },
+    "落版": {
+      "kind": "title",
+      "entrance": "bounce",
+      "intro": 20,
+      "style": "shadow"
+    },
+    "闪切": {
+      "kind": "sound",
+      "sound": "whoosh",
+      "pitch": 3
+    },
+    "夜色": {
+      "kind": "look",
+      "id": "dusk",
+      "strength": 55
+    }
+  }
+}

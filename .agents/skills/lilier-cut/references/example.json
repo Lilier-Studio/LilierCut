@@ -1,0 +1,48 @@
+{
+  "steps": [
+    {
+      "op": "aspect",
+      "fps": 30
+    },
+    {
+      "op": "layer",
+      "kind": "shape",
+      "width": 100,
+      "height": 100,
+      "color": "#172F46",
+      "start": 0,
+      "track": 0,
+      "length": 90
+    },
+    {
+      "op": "template",
+      "name": "夜色",
+      "i": 0
+    },
+    {
+      "op": "template",
+      "name": "冷光片名",
+      "start": 0,
+      "track": 1,
+      "length": 90,
+      "text": "Lilier Cut",
+      "size": 142
+    },
+    {
+      "op": "template",
+      "name": "闪切",
+      "start": 0,
+      "track": 2,
+      "length": 18
+    },
+    {
+      "op": "layer",
+      "kind": "sound",
+      "track": 2,
+      "start": 18,
+      "length": 57,
+      "sound": "chime",
+      "pitch": -5
+    }
+  ]
+}

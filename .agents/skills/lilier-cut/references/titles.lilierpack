@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "templates": {
+    "暮金": {"kind": "title", "style": "shadow", "size": 112, "color": "#FFD28B"},
+    "轻盈入场": {"kind": "title", "entrance": "rise", "intro": 22},
+    "轻柔退场": {"kind": "title", "exit": "fade", "outro": 26}
+  }
+}

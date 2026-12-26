@@ -1,0 +1,7 @@
+PySide6==6.12.1
+psutil==7.2.2
+av==19.1.0
+numpy==2.2.6
+opencv-python-headless==4.12.0.88
+onnxruntime-directml==1.24.4
+moderngl==5.12.0

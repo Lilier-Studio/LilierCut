@@ -1,0 +1,737 @@
+[
+  {
+    "name": "FFmpeg-74e4393595.tar.gz",
+    "url": "https://codeload.github.com/FFmpeg/FFmpeg/tar.gz/74e4393595cf2b5857f0da925c4e0dd74ea306e5",
+    "sha256": "4ae3618b0d38a14bb8f86a6b90de63c4b6b55d4de8e812a4900d07d2188b54de"
+  },
+  {
+    "name": "OpenBLAS-0.3.29.tar.gz",
+    "url": "https://codeload.github.com/OpenMathLib/OpenBLAS/tar.gz/refs/tags/v0.3.29",
+    "sha256": "38240eee1b29e2bde47ebb5d61160207dc68668a54cac62c076bb5032013b1eb"
+  },
+  {
+    "name": "PyAV-v19.1.0.tar.gz",
+    "url": "https://codeload.github.com/PyAV-Org/PyAV/tar.gz/refs/tags/v19.1.0",
+    "sha256": "3b49e08e73f85017131129a3919d7b8c0d4861ad272c58fb027b17d14dffdecb"
+  },
+  {
+    "name": "Python-3.13.2.tar.xz",
+    "url": "https://www.python.org/ftp/python/3.13.2/Python-3.13.2.tar.xz",
+    "sha256": "d984bcc57cd67caab26f7def42e523b1c015bbc5dc07836cf4f0b63fa159eb56"
+  },
+  {
+    "name": "ffmpeg-9.0.2.tar.xz",
+    "url": "https://ffmpeg.org/releases/ffmpeg-9.0.2.tar.xz",
+    "sha256": "8c3850283eb25fa026482078a04051e0be17347b09ef81a0849bec15a96e002e"
+  },
+  {
+    "name": "ffmpeg-9.1.tar.xz",
+    "url": "https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz",
+    "sha256": "1a4d394ae63d190a526cd052eb4415c156b5c5e2df37efab41a7de0b8fde2433"
+  },
+  {
+    "name": "gcc-16.2.0.tar.xz",
+    "url": "https://ftp.gnu.org/gnu/gcc/gcc-16.2.0/gcc-16.2.0.tar.xz",
+    "sha256": "e6738e29597f733270731aa90600f37ffdc045079dfc27ec7e8192cc81085c3e"
+  },
+  {
+    "name": "gyan-SDL-fda4ece27.tar.gz",
+    "url": "https://codeload.github.com/libsdl-org/SDL/tar.gz/fda4ece27",
+    "sha256": "2bf88d7e24a434ac6334543120ad258385b890cfbdc76f7076aad9379786904f"
+  },
+  {
+    "name": "gyan-SVT-AV1-d0d5c7e01.tar.gz",
+    "url": "https://codeload.github.com/psy-ex/svt-av1-psy/tar.gz/d0d5c7e01",
+    "sha256": "4fe6b648fe547f791bc9f97e7a42fd2d06a96e3920479a087308f1d36fcabef1"
+  },
+  {
+    "name": "gyan-SVT-JPEG-XS-2dc3564.tar.gz",
+    "url": "https://codeload.github.com/OpenVisualCloud/SVT-JPEG-XS/tar.gz/2dc3564",
+    "sha256": "fb878e2a826cff90aa9435391ed5163e60a4ec0cd427a3317c0301b114e5c65f"
+  },
+  {
+    "name": "gyan-aom-e0425ecc02.tar.gz",
+    "url": "https://aomedia.googlesource.com/aom/+archive/e0425ecc02.tar.gz",
+    "sha256": "42643e5527ae8597cd4fcfc5348d5d3d74bb8d9570669cd41c8b233f03c990ea"
+  },
+  {
+    "name": "gyan-aribb24-5e9be27.tar.gz",
+    "url": "https://codeload.github.com/nkoriyama/aribb24/tar.gz/5e9be27",
+    "sha256": "5fa2e8cc4923a2e31410a69bd4bb4c82eb1ee2c90ba93d17c66536f19f020599"
+  },
+  {
+    "name": "gyan-astc-encoder-dba7cfd.tar.gz",
+    "url": "https://codeload.github.com/ARM-software/astc-encoder/tar.gz/dba7cfd",
+    "sha256": "e5d94a8e77bbf79097b0595e7f76dcafcc381840f7d2f48b5496274cdf80b1e5"
+  },
+  {
+    "name": "gyan-avisynth+-b5ec8855.tar.gz",
+    "url": "https://codeload.github.com/AviSynth/AviSynthPlus/tar.gz/b5ec8855",
+    "sha256": "b32a75b2f4c825007c00aa7a883d07692d5991347c3e7652f483e225c79552e0"
+  },
+  {
+    "name": "gyan-cairo-07adef44b.tar.gz",
+    "url": "https://gitlab.freedesktop.org/cairo/cairo/-/archive/07adef44b/cairo-07adef44b.tar.gz",
+    "sha256": "fc51288fb649e9428183a2bbcfe01ef254dff9cc0143163f1a2b5eeead551e9d"
+  },
+  {
+    "name": "gyan-chromaprint-1.6.2.tar.gz",
+    "url": "https://codeload.github.com/acoustid/chromaprint/tar.gz/refs/tags/v1.6.2",
+    "sha256": "7f92ea1141429b43f695a1ba56d5058132f89fae5f137ce705afc57734f6b5fa"
+  },
+  {
+    "name": "gyan-codec2-310777b1.tar.gz",
+    "url": "https://codeload.github.com/drowe67/codec2/tar.gz/310777b1",
+    "sha256": "3fcd27c0f2a2ec920cf76003a5e36464267798fb14d81db087176589d48a7c39"
+  },
+  {
+    "name": "gyan-curl-9637d6b844.tar.gz",
+    "url": "https://codeload.github.com/curl/curl/tar.gz/9637d6b844",
+    "sha256": "e1b286062ac5494519b2c594e534700913c04eeb7a81fabb101352822351e516"
+  },
+  {
+    "name": "gyan-dav1d-39834d7f.tar.gz",
+    "url": "https://code.videolan.org/videolan/dav1d/-/archive/39834d7f/dav1d-39834d7f.tar.gz",
+    "sha256": "5d558aeb672686c0cec9dce7e0a01167e5f02b940fefba9b11d6530e3b3c2691"
+  },
+  {
+    "name": "gyan-davs2-b41cf11.tar.gz",
+    "url": "https://codeload.github.com/pkuvcl/davs2/tar.gz/b41cf11",
+    "sha256": "1ee4d601e4a8b394de71f48cef97d7fc5dc500cd87390773800476b7ad5e575f"
+  },
+  {
+    "name": "gyan-dvdnav-8147ccd.tar.gz",
+    "url": "https://code.videolan.org/videolan/libdvdnav/-/archive/8147ccd/dvdnav-8147ccd.tar.gz",
+    "sha256": "54cdb9eac1ae63ba6e71f9e557ff200e70e7745973b46a51ad37480584d1f40d"
+  },
+  {
+    "name": "gyan-dvdread-0f30df5.tar.gz",
+    "url": "https://code.videolan.org/videolan/libdvdread/-/archive/0f30df5/dvdread-0f30df5.tar.gz",
+    "sha256": "31eda35230d3450ce5d3c95ee038f0bb9bc964eb4d207701102db61b52d703dc"
+  },
+  {
+    "name": "gyan-ffnvcodec-f205307.tar.gz",
+    "url": "https://codeload.github.com/FFmpeg/nv-codec-headers/tar.gz/f205307",
+    "sha256": "3137af4a10a146e91e76944aa43df73a12c023ed42091d96aebe500c6b42fe11"
+  },
+  {
+    "name": "gyan-flite-6c9f20d.tar.gz",
+    "url": "https://codeload.github.com/festvox/flite/tar.gz/6c9f20d",
+    "sha256": "8179b4b496eb326fafefc2e6ac6e1002615611854011a078cede6c304a729a89"
+  },
+  {
+    "name": "gyan-freetype-dbb00e52.tar.gz",
+    "url": "https://codeload.github.com/freetype/freetype/tar.gz/dbb00e52",
+    "sha256": "e98f49562905f7dcb7976dc74d8ad1d2a44431ef79e5f103cfaab354a16c159e"
+  },
+  {
+    "name": "gyan-frei0r-6156f2e.tar.gz",
+    "url": "https://codeload.github.com/dyne/frei0r/tar.gz/6156f2e",
+    "sha256": "212cae85bb545145bfc2dd4907ce04c4ddca45607f165a877b35e2faff853e23"
+  },
+  {
+    "name": "gyan-game-music-emu-8238afd.tar.gz",
+    "url": "https://codeload.github.com/libgme/game-music-emu/tar.gz/8238afd",
+    "sha256": "d7d1a1c269af220b88ef73a89b880f659ee641f6e945aeda5a66f7a7fadf4201"
+  },
+  {
+    "name": "gyan-gsm-1.0.24.tar.gz",
+    "url": "https://www.quut.com/gsm/gsm-1.0.24.tar.gz",
+    "sha256": "a3c40c6471928383f4abfcb2e8f24012a1f562be2f17b8d672145d5986681a92"
+  },
+  {
+    "name": "gyan-harfbuzz-7621b1cf.tar.gz",
+    "url": "https://codeload.github.com/harfbuzz/harfbuzz/tar.gz/7621b1cf",
+    "sha256": "a8a632f50b39ac920b9ae0064ee42dd9845a88e9eaf7c19a77e2c0ca6328ed0e"
+  },
+  {
+    "name": "gyan-ladspa-sdk-1.17.tar.gz",
+    "url": "https://www.ladspa.org/download/ladspa_sdk_1.17.tgz",
+    "sha256": "27d24f279e4b81bd17ecbdcc38e4c42991bb388826c0b200067ce0eb59d3da5b"
+  },
+  {
+    "name": "gyan-lame-4.0.tar.gz",
+    "url": "https://downloads.sourceforge.net/project/lame/lame/4.0/lame-4.0.tar.gz",
+    "sha256": "3df5124d5ad3a98312ffd7ba6a9b36230e4f8a3e66d3ce0f425e336c32d216eb"
+  },
+  {
+    "name": "gyan-lc3-f9c127f.tar.gz",
+    "url": "https://codeload.github.com/google/liblc3/tar.gz/f9c127f",
+    "sha256": "665645d91f7dcc0ab5547663defe0ffc32d9f922f980f8fc48e7904d83402825"
+  },
+  {
+    "name": "gyan-lcms2-2.20.tar.gz",
+    "url": "https://codeload.github.com/mm2/Little-CMS/tar.gz/refs/tags/lcms2.20",
+    "sha256": "49908a4492fe7fc886517d636474bd953ebe698d38ecd3ee5862dfa308dd43ae"
+  },
+  {
+    "name": "gyan-lensfun-52cf1a7b.tar.gz",
+    "url": "https://codeload.github.com/lensfun/lensfun/tar.gz/52cf1a7b",
+    "sha256": "7d1d2c6f9432c9b554a2f6fa6683f003a943a33134c6e26919da074e347df1df"
+  },
+  {
+    "name": "gyan-libaribcaption-517b011.tar.gz",
+    "url": "https://codeload.github.com/xqq/libaribcaption/tar.gz/517b011",
+    "sha256": "e6dd4ed6be91451e57a03810282e960135e976d509b73784a68228133b81d1cf"
+  },
+  {
+    "name": "gyan-libass-21b5a54.tar.gz",
+    "url": "https://codeload.github.com/libass/libass/tar.gz/21b5a54",
+    "sha256": "de53c3f23e31028a4c1628910ac22748531f3d80fff67b97f3920b22735ac117"
+  },
+  {
+    "name": "gyan-libbluray-1398cc9.tar.gz",
+    "url": "https://code.videolan.org/videolan/libbluray/-/archive/1398cc9/libbluray-1398cc9.tar.gz",
+    "sha256": "bffd28d6a5b980cca7dd59034efd4750c6496696a75cfef4b1af918e66398778"
+  },
+  {
+    "name": "gyan-libbs2b-3.1.0.tar.gz",
+    "url": "https://deb.debian.org/debian/pool/main/libb/libbs2b/libbs2b_3.1.0+dfsg.orig.tar.gz",
+    "sha256": "c23faf614f787342c1a1a40f83064f2e5a49391733c029dc31d09fba759cee0a"
+  },
+  {
+    "name": "gyan-libcaca-0.99.beta20.tar.gz",
+    "url": "https://codeload.github.com/cacalabs/libcaca/tar.gz/refs/tags/v0.99.beta20",
+    "sha256": "3edb8763a8f888ed4d4b85b3a056e81c840d5d27f79bdebc0b991688b23084f2"
+  },
+  {
+    "name": "gyan-libcdio-paranoia-10.2+2.0.2.tar.bz2",
+    "url": "https://ftp.gnu.org/gnu/libcdio/libcdio-paranoia-10.2+2.0.2.tar.bz2",
+    "sha256": "186892539dedd661276014d71318c8c8f97ecb1250a86625256abd4defbf0d0c"
+  },
+  {
+    "name": "gyan-libilbc-6adb26d4a4.tar.gz",
+    "url": "https://codeload.github.com/TimothyGu/libilbc/tar.gz/6adb26d4a4",
+    "sha256": "790f99366fe13d8452f7db982dea52b229f8a49c1592d9b052560d9670e2c4b8"
+  },
+  {
+    "name": "gyan-libjxl-0c65c190.tar.gz",
+    "url": "https://codeload.github.com/libjxl/libjxl/tar.gz/0c65c190",
+    "sha256": "f46c879b51f37158c7b48fed9c0a733b09ddd0d450279558d78d33af54572a4a"
+  },
+  {
+    "name": "gyan-liblcevc-dec-4.3.1.tar.gz",
+    "url": "https://codeload.github.com/v-novaltd/LCEVCdec/tar.gz/refs/tags/4.3.1",
+    "sha256": "ec1602f9e94b6cf6cb8f5fb50241cc89fb8a1c7c7ddf4afae4fc010cdbf1dbf9"
+  },
+  {
+    "name": "gyan-libmodplug-0.8.9.0.tar.gz",
+    "url": "https://deb.debian.org/debian/pool/main/libm/libmodplug/libmodplug_0.8.9.0.orig.tar.gz",
+    "sha256": "457ca5a6c179656d66c01505c0d95fafaead4329b9dbaa0f997d00a3508ad9de"
+  },
+  {
+    "name": "gyan-libmysofa-648eed0.tar.gz",
+    "url": "https://codeload.github.com/hoene/libmysofa/tar.gz/648eed0",
+    "sha256": "d9132f9a007433eadf1fe394eacf725b9739b1ca3a0778f63aa1b87ec293f175"
+  },
+  {
+    "name": "gyan-libopencolorio-22dd9c4f.tar.gz",
+    "url": "https://codeload.github.com/AcademySoftwareFoundation/OpenColorIO/tar.gz/22dd9c4f",
+    "sha256": "857324c3636f75eea707e1f3a0fc4a42f7c773e80980e3e7703d18517189aa6d"
+  },
+  {
+    "name": "gyan-libplacebo-58dfee7.tar.gz",
+    "url": "https://code.videolan.org/videolan/libplacebo/-/archive/58dfee7/libplacebo-58dfee7.tar.gz",
+    "sha256": "78d9851c022e84ebe74b5af0b2556f62fa29784c56f54fca673bacd4cc64e258"
+  },
+  {
+    "name": "gyan-librabbitmq-540e497.tar.gz",
+    "url": "https://codeload.github.com/alanxz/rabbitmq-c/tar.gz/540e497",
+    "sha256": "0c33e391920390591815a2108a42720c47a85bdb95d140a7af5c1e0732f5619a"
+  },
+  {
+    "name": "gyan-librist-a911bee.tar.gz",
+    "url": "https://code.videolan.org/rist/librist/-/archive/a911bee/librist-a911bee.tar.gz",
+    "sha256": "7f532a09a4f485af449be17b7e78b9d32c880ac40c12514a50f048485dd745c7"
+  },
+  {
+    "name": "gyan-libsoxr-0.1.3.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/libs/libsoxr/libsoxr_0.1.3.orig.tar.xz",
+    "sha256": "b111c15fdc8c029989330ff559184198c161100a59312f5dc19ddeb9b5a15889"
+  },
+  {
+    "name": "gyan-libssh-0.12.2.tar.xz",
+    "url": "https://www.libssh.org/files/0.12/libssh-0.12.2.tar.xz",
+    "sha256": "49560f677d96e3706a904ac2de1116e25f3680937d51e5c92198fcba4a1c1e9f"
+  },
+  {
+    "name": "gyan-libvo-amrwbenc-884dd24.tar.gz",
+    "url": "https://codeload.github.com/mstorsjo/vo-amrwbenc/tar.gz/884dd24",
+    "sha256": "9101dc94cae04c1f87e7b360bea7d8a6677f086581543c7e359473a3aeb4b863"
+  },
+  {
+    "name": "gyan-libvpl-412c5cf.tar.gz",
+    "url": "https://codeload.github.com/intel/libvpl/tar.gz/412c5cf",
+    "sha256": "bfee251e949d743daae37ab9835ae4cc20dc30509fe87e8731ca2f164750137c"
+  },
+  {
+    "name": "gyan-libwebp-7c382bd.tar.gz",
+    "url": "https://codeload.github.com/webmproject/libwebp/tar.gz/7c382bd",
+    "sha256": "adafeea99cf030ceb2bd6fe89267410abf33785690a08ef0e05044c8bebc617e"
+  },
+  {
+    "name": "gyan-openal-soft-255a0e2785.tar.gz",
+    "url": "https://codeload.github.com/kcat/openal-soft/tar.gz/255a0e2785",
+    "sha256": "e5b4bb4dbc2c5e6dcbe13a72c749cfd3e7ad2d09a0fee3312b65f28f4dd8fbd4"
+  },
+  {
+    "name": "gyan-openapv-3f02913.tar.gz",
+    "url": "https://codeload.github.com/AcademySoftwareFoundation/openapv/tar.gz/3f02913",
+    "sha256": "100d590c09c8777e2b8fb2ca402ee2733dc3cbae20bb5d60468b377d11c6b9ab"
+  },
+  {
+    "name": "gyan-opencl-headers-82f6031.tar.gz",
+    "url": "https://codeload.github.com/KhronosGroup/OpenCL-Headers/tar.gz/82f6031",
+    "sha256": "94b6588bd60e64603c2f6133933b5678b96d9368f79a0251cbc189fd4424d9b9"
+  },
+  {
+    "name": "gyan-opencl-loader-d0be526.tar.gz",
+    "url": "https://codeload.github.com/KhronosGroup/OpenCL-ICD-Loader/tar.gz/d0be526",
+    "sha256": "93ff319fe67484f20156a5323c5dca4a8f548a882f75a4c03889909f940a0841"
+  },
+  {
+    "name": "gyan-opencore-amr-0.1.6.tar.gz",
+    "url": "https://deb.debian.org/debian/pool/main/o/opencore-amr/opencore-amr_0.1.6.orig.tar.gz",
+    "sha256": "483eb4061088e2b34b358e47540b5d495a96cd468e361050fae615b1809dc4a1"
+  },
+  {
+    "name": "gyan-openjpeg2-2.5.4.tar.gz",
+    "url": "https://codeload.github.com/uclouvain/openjpeg/tar.gz/refs/tags/v2.5.4",
+    "sha256": "a695fbe19c0165f295a8531b1e4e855cd94d0875d2f88ec4b61080677e27188a"
+  },
+  {
+    "name": "gyan-openmpt-8ec17a9c.tar.gz",
+    "url": "https://codeload.github.com/OpenMPT/openmpt/tar.gz/8ec17a9c",
+    "sha256": "42734e9aa288ec88a1f5443a93ba985e8b460a54e3a6057939471d7627e7ab42"
+  },
+  {
+    "name": "gyan-opus-0145a624.tar.gz",
+    "url": "https://codeload.github.com/xiph/opus/tar.gz/0145a624",
+    "sha256": "847cffcc9e96926058347f3af6d5c09c80512aee6368a2bc3ea8cfb492349f8e"
+  },
+  {
+    "name": "gyan-qrencode-715e29f.tar.gz",
+    "url": "https://codeload.github.com/fukuchi/libqrencode/tar.gz/715e29f",
+    "sha256": "96b5c13ca2579ab3ae4076636232fc8a8431dcf2b5828075bf678240d6ef900c"
+  },
+  {
+    "name": "gyan-quirc-f2e4271.tar.gz",
+    "url": "https://codeload.github.com/dlbeer/quirc/tar.gz/f2e4271",
+    "sha256": "b2dc7fbf12684198b8a0a0ab85ac8d5e3c141bbba0f0f2ba754e40bb14fa0753"
+  },
+  {
+    "name": "gyan-rav1e-31435de.tar.gz",
+    "url": "https://codeload.github.com/xiph/rav1e/tar.gz/31435de",
+    "sha256": "2c3a1f19e117c14c034690263b6105346df6e640a85d379830c3316701476411"
+  },
+  {
+    "name": "gyan-rubberband-e4296ac.tar.gz",
+    "url": "https://codeload.github.com/breakfastquay/rubberband/tar.gz/e4296ac",
+    "sha256": "f445adb67043b02f4799457aa21d54d586d3c18ac7a295cc64858193269b76b4"
+  },
+  {
+    "name": "gyan-shine-ab5e352.tar.gz",
+    "url": "https://codeload.github.com/toots/shine/tar.gz/ab5e352",
+    "sha256": "3aaa127e9100a5a06af14be152c645b32877ae05b7adeeeab770737cf3ce5067"
+  },
+  {
+    "name": "gyan-snappy-1.3.1.tar.gz",
+    "url": "https://codeload.github.com/google/snappy/tar.gz/refs/tags/1.3.1",
+    "sha256": "893f708a0bf4b5529d555ffcee390e940e932fcf90261f682604475a76cd0247"
+  },
+  {
+    "name": "gyan-speex-09b569d.tar.gz",
+    "url": "https://codeload.github.com/xiph/speex/tar.gz/09b569d",
+    "sha256": "6a7519fbc4f79b4910fb4e3eb1f5c4ab94ef92aa3e6d5704dc61968669537371"
+  },
+  {
+    "name": "gyan-srt-80e0bc4.tar.gz",
+    "url": "https://codeload.github.com/Haivision/srt/tar.gz/80e0bc4",
+    "sha256": "686d9323b708bbc91557c8d8965d485bc5fbe15ded84aba6609506f29dbd3a33"
+  },
+  {
+    "name": "gyan-theora-28fd5ec.tar.gz",
+    "url": "https://codeload.github.com/xiph/theora/tar.gz/28fd5ec",
+    "sha256": "aff8f3fd9a28ddfaf3e85ed9d4e1f1ea063c64b09c8fa4129ec218aae89de212"
+  },
+  {
+    "name": "gyan-twolame-0.4.0.tar.gz",
+    "url": "https://deb.debian.org/debian/pool/main/t/twolame/twolame_0.4.0.orig.tar.gz",
+    "sha256": "cc35424f6019a88c6f52570b63e1baf50f62963a3eac52a03a800bb070d7c87d"
+  },
+  {
+    "name": "gyan-uavs3d-1.2.tar.gz",
+    "url": "https://codeload.github.com/uavs3/uavs3d/tar.gz/refs/tags/1.2",
+    "sha256": "faa1f1f82badc0603d9944bb5af7b961dd42236e2c3a7aa8fcfc080bbeb5b157"
+  },
+  {
+    "name": "gyan-vaapi-f052e984.tar.gz",
+    "url": "https://codeload.github.com/intel/libva/tar.gz/f052e984",
+    "sha256": "d3b3a37b0b2a62b2ade2bf5e878f8252962fd9177452e7e4e2a171e5786a54df"
+  },
+  {
+    "name": "gyan-vapoursynth-dfe97e09.tar.gz",
+    "url": "https://codeload.github.com/vapoursynth/vapoursynth/tar.gz/dfe97e09",
+    "sha256": "54e89f1b7fe70c492c65535bc778a636cd69da646428f2f1d2aaf428608742c4"
+  },
+  {
+    "name": "gyan-vidstab-e2445c4.tar.gz",
+    "url": "https://codeload.github.com/georgmartius/vid.stab/tar.gz/e2445c4",
+    "sha256": "2da8a4b945746647a6d9df0c2745475cf527832e75bbbb4a1ade25e7b8c23619"
+  },
+  {
+    "name": "gyan-vmaf-a6ed0f1.tar.gz",
+    "url": "https://codeload.github.com/Netflix/vmaf/tar.gz/a6ed0f1",
+    "sha256": "69d107554e1e1f882641821d41720743d7d4c3fbf9f5510bcc733ef6c9f74c24"
+  },
+  {
+    "name": "gyan-vorbis-1b75110b.tar.gz",
+    "url": "https://codeload.github.com/xiph/vorbis/tar.gz/1b75110b",
+    "sha256": "95d38f6743258dcf9f223c6838cb831a89ca14dcf5724dc5e4fb525371fdd7c0"
+  },
+  {
+    "name": "gyan-vpx-e019cffb8.tar.gz",
+    "url": "https://codeload.github.com/webmproject/libvpx/tar.gz/e019cffb8",
+    "sha256": "006f95c1048510aaff87bbb2d34d1de287b34d2266e3da5b3519c20b90f46ccb"
+  },
+  {
+    "name": "gyan-vulkan-loader-0b137080.tar.gz",
+    "url": "https://codeload.github.com/KhronosGroup/Vulkan-Loader/tar.gz/0b137080",
+    "sha256": "7336dce281897d4704a4d7436fb6bb471cffec88d53e102ed7832ba52e7870b4"
+  },
+  {
+    "name": "gyan-vvenc-a455d51.tar.gz",
+    "url": "https://codeload.github.com/fraunhoferhhi/vvenc/tar.gz/a455d51",
+    "sha256": "4c891b3cb6578084e64a8952ddd86fe0cae67ca8282330f8f8b93e629a5e8a3e"
+  },
+  {
+    "name": "gyan-whisper-5922450f.tar.gz",
+    "url": "https://codeload.github.com/ggml-org/whisper.cpp/tar.gz/5922450f",
+    "sha256": "0187228d26be9c5f89270b3fb49a5b9fe7d85374ee6bd3a3946ad3b218a68434"
+  },
+  {
+    "name": "gyan-x265-0aa41217.tar.gz",
+    "url": "https://codeload.github.com/Multicorewareinc/x265/tar.gz/0aa41217",
+    "sha256": "58f6e19533c771a923a82d52cda8f33b9ecbc3ec75e8475fc3cda49504bcb30a"
+  },
+  {
+    "name": "gyan-xavs2-1.4.tar.gz",
+    "url": "https://codeload.github.com/pkuvcl/xavs2/tar.gz/refs/tags/1.4",
+    "sha256": "1e6d731cd64cb2a8940a0a3fd24f9c2ac3bb39357d802432a47bc20bad52c6ce"
+  },
+  {
+    "name": "gyan-xevd-v0.8.0.tar.gz",
+    "url": "https://codeload.github.com/mpeg5/xevd/tar.gz/refs/tags/v0.8.0",
+    "sha256": "258d626fbb6c7ea1677b4fb0ffed3eaca2ec312810d6a76f67359fdc16068472"
+  },
+  {
+    "name": "gyan-xeve-v0.7.1.tar.gz",
+    "url": "https://codeload.github.com/mpeg5/xeve/tar.gz/refs/tags/v0.7.1",
+    "sha256": "5d1249212f431816b4723937c9ec8491b45ee1bb75c0f46692deaf7f59fbf19c"
+  },
+  {
+    "name": "gyan-xvidcore-1.3.7.tar.gz",
+    "url": "https://downloads.xvid.com/downloads/xvidcore-1.3.7.tar.gz",
+    "sha256": "abbdcbd39555691dd1c9b4d08f0a031376a3b211652c0d8b3b8aa9be1303ce2d"
+  },
+  {
+    "name": "gyan-zeromq-4.3.5.tar.gz",
+    "url": "https://codeload.github.com/zeromq/libzmq/tar.gz/refs/tags/v4.3.5",
+    "sha256": "6c972d1e6a91a0ecd79c3236f04cf0126f2f4dfbbad407d72b4606a7ba93f9c6"
+  },
+  {
+    "name": "gyan-zimg-67e0603.tar.gz",
+    "url": "https://codeload.github.com/sekrit-twc/zimg/tar.gz/67e0603",
+    "sha256": "2db508300c38cdf2ccf5134ae0d165ad8a6f59667959163e73237f49283f421a"
+  },
+  {
+    "name": "gyan-zvbi-v0.2.46.tar.gz",
+    "url": "https://codeload.github.com/zapping-vbi/zvbi/tar.gz/v0.2.46",
+    "sha256": "817a26118e2654155ee761cd39414885986a4315fdb6617af5314090ddfffd10"
+  },
+  {
+    "name": "libffi-3.4.4.tar.gz",
+    "url": "https://github.com/libffi/libffi/releases/download/v3.4.4/libffi-3.4.4.tar.gz",
+    "sha256": "d66c56ad259a82cf2a9dfc408b32bf5da52371500b84745f7fb8b645712df676"
+  },
+  {
+    "name": "libiconv-1.19.1.tar.gz",
+    "url": "https://ftp.gnu.org/gnu/libiconv/libiconv-1.19.1.tar.gz",
+    "sha256": "9a06844846d664d7122161700c10a64480d7c7bcead3091925a785b38c91edab"
+  },
+  {
+    "name": "llvm-3.6.2.src.tar.xz",
+    "url": "https://releases.llvm.org/3.6.2/llvm-3.6.2.src.tar.xz",
+    "sha256": "f60dc158bfda6822de167e87275848969f0558b3134892ff54fced87e4667b94"
+  },
+  {
+    "name": "mesa-11.2.2.tar.xz",
+    "url": "https://archive.mesa3d.org/older-versions/11.x/11.2.2/mesa-11.2.2.tar.xz",
+    "sha256": "40e148812388ec7c6d7b6657d5a16e2e8dabba8b97ddfceea5197947647bdfb4"
+  },
+  {
+    "name": "mingw-w64-1a99f8514.tar.gz",
+    "url": "https://codeload.github.com/mingw-w64/mingw-w64/tar.gz/1a99f8514",
+    "sha256": "3f32f6ef4f5d4a2498d900005976679da894577e314dfb32857893d4299c68cc"
+  },
+  {
+    "name": "mingw-w64-gcc-16.2.0-7.src.tar.zst",
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-gcc-16.2.0-7.src.tar.zst",
+    "sha256": "bdd1b2cd820cd67d38b42a174180bdd589b80b97af1a8b042d6c4da9176bac93"
+  },
+  {
+    "name": "mingw-w64-libiconv-1.19.1-1.src.tar.zst",
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-libiconv-1.19.1-1.src.tar.zst",
+    "sha256": "ed46bb1b524ad9bd9d843091bf7b18ab23e5cd21fef6de743c8c943bdc11dabe"
+  },
+  {
+    "name": "mingw-w64-winpthreads-14.0.0.r598.ge3d18511f-1.src.tar.zst",
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-winpthreads-14.0.0.r598.ge3d18511f-1.src.tar.zst",
+    "sha256": "1da3dad4f6916d0c23e8fe76c38ed79946fb32078f94047c0475229b8112a1db"
+  },
+  {
+    "name": "mingw-w64-zlib-1.4-2.src.tar.zst",
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-zlib-1.4-2.src.tar.zst",
+    "sha256": "28415621a0f6c16bc20b0ce50cd1ae3632dd9f27bdc5776ab3ec18e8d2f00dcd"
+  },
+  {
+    "name": "numpy-2.2.6.tar.gz",
+    "url": "https://codeload.github.com/numpy/numpy/tar.gz/refs/tags/v2.2.6",
+    "sha256": "4d7604ff87ace3af216f4ff469ce101315fc0a8c3f8b38fb721c5299d7b87406"
+  },
+  {
+    "name": "openblas-libs-0.3.29.0.0.tar.gz",
+    "url": "https://codeload.github.com/MacPython/openblas-libs/tar.gz/refs/tags/v0.3.29.0.0",
+    "sha256": "b9d1512ed90547eb8daa13eb367de48ce0ee84b4240f425f4cb83161854ad823"
+  },
+  {
+    "name": "openssl-3.0.15.tar.gz",
+    "url": "https://github.com/openssl/openssl/releases/download/openssl-3.0.15/openssl-3.0.15.tar.gz",
+    "sha256": "23c666d0edf20f14249b3d8f0368acaee9ab585b09e1de82107c66e1f3ec9533"
+  },
+  {
+    "name": "pyav-ffmpeg-9.1-2.tar.gz",
+    "url": "https://codeload.github.com/PyAV-Org/pyav-ffmpeg/tar.gz/refs/tags/9.1-2",
+    "sha256": "005fb9ca395f61159f79fe8ddb0d6483ba4ddbe3fba0bf9dcc7d1cc4e111cbb1"
+  },
+  {
+    "name": "pyinstaller-6.22.3.tar.gz",
+    "url": "https://codeload.github.com/pyinstaller/pyinstaller/tar.gz/refs/tags/v6.22.3",
+    "sha256": "f07fc92f550f6ece2ff4e6c3bddb799601abcac2bf79d4e410a326c3123d82da"
+  },
+  {
+    "name": "pyside-setup-everywhere-src-6.12.1.tar.xz",
+    "url": "https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.12.1-src/pyside-setup-everywhere-src-6.12.1.tar.xz",
+    "sha256": "0aa1cc6fccad1a3d326c01a793597d2c7cc9c81a9da2c2dd37e5d0bab04f2300",
+    "mirrors": [
+      "https://qt.mirror.constant.com/official_releases/QtForPython/pyside6/PySide6-6.12.1-src/pyside-setup-everywhere-src-6.12.1.tar.xz",
+      "https://mirrors.20i.com/pub/qt.io/official_releases/QtForPython/pyside6/PySide6-6.12.1-src/pyside-setup-everywhere-src-6.12.1.tar.xz",
+      "https://www.mirrorservice.org/sites/download.qt-project.org/official_releases/QtForPython/pyside6/PySide6-6.12.1-src/pyside-setup-everywhere-src-6.12.1.tar.xz",
+      "https://ftp.fau.de/qtproject/official_releases/QtForPython/pyside6/PySide6-6.12.1-src/pyside-setup-everywhere-src-6.12.1.tar.xz"
+    ]
+  },
+  {
+    "name": "qt5-v6.12.1.tar.gz",
+    "url": "https://codeload.github.com/qt/qt5/tar.gz/refs/tags/v6.12.1",
+    "sha256": "9e6189575c0763eba3b977bbc458fe04ba6ea7423def9e98194fef6a933c6909"
+  },
+  {
+    "name": "qtbase-everywhere-src-6.12.1.tar.xz",
+    "url": "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtbase-everywhere-src-6.12.1.tar.xz",
+    "sha256": "cd837bb9fd631e20439a04eaa0c2f252f19ad92fdf5adf10229d0fbc2fab2d53",
+    "mirrors": [
+      "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qtbase-everywhere-src-6.12.1.tar.xz",
+      "https://mirrors.20i.com/pub/qt.io/archive/qt/6.12/6.12.1/submodules/qtbase-everywhere-src-6.12.1.tar.xz",
+      "https://ftp.fau.de/qtproject/archive/qt/6.12/6.12.1/submodules/qtbase-everywhere-src-6.12.1.tar.xz",
+      "https://mirror.accum.se/mirror/qt.io/qtproject/archive/qt/6.12/6.12.1/submodules/qtbase-everywhere-src-6.12.1.tar.xz"
+    ]
+  },
+  {
+    "name": "qtdeclarative-everywhere-src-6.12.1.tar.xz",
+    "url": "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtdeclarative-everywhere-src-6.12.1.tar.xz",
+    "sha256": "91853e52d7ba958bfd85ea46b5efcf4a3b28b02e7bcd0e7c97a7b797ed6d1ecc",
+    "mirrors": [
+      "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qtdeclarative-everywhere-src-6.12.1.tar.xz",
+      "https://mirrors.20i.com/pub/qt.io/archive/qt/6.12/6.12.1/submodules/qtdeclarative-everywhere-src-6.12.1.tar.xz",
+      "https://ftp.fau.de/qtproject/archive/qt/6.12/6.12.1/submodules/qtdeclarative-everywhere-src-6.12.1.tar.xz",
+      "https://mirror.accum.se/mirror/qt.io/qtproject/archive/qt/6.12/6.12.1/submodules/qtdeclarative-everywhere-src-6.12.1.tar.xz"
+    ]
+  },
+  {
+    "name": "qtimageformats-everywhere-src-6.12.1.tar.xz",
+    "url": "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtimageformats-everywhere-src-6.12.1.tar.xz",
+    "sha256": "20a40732228cf0734c5b2335d4a816c1cab97dcdcc6d13073c0b1065e1c6c608",
+    "mirrors": [
+      "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qtimageformats-everywhere-src-6.12.1.tar.xz",
+      "https://mirrors.20i.com/pub/qt.io/archive/qt/6.12/6.12.1/submodules/qtimageformats-everywhere-src-6.12.1.tar.xz",
+      "https://ftp.fau.de/qtproject/archive/qt/6.12/6.12.1/submodules/qtimageformats-everywhere-src-6.12.1.tar.xz",
+      "https://mirror.accum.se/mirror/qt.io/qtproject/archive/qt/6.12/6.12.1/submodules/qtimageformats-everywhere-src-6.12.1.tar.xz"
+    ]
+  },
+  {
+    "name": "qtlanguageserver-everywhere-src-6.12.1.tar.xz",
+    "url": "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtlanguageserver-everywhere-src-6.12.1.tar.xz",
+    "sha256": "4e9315a05fb9ef7c8e33d1077b11ea40a364947a8a77768bb4dab58a189ea7e7",
+    "mirrors": [
+      "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qtlanguageserver-everywhere-src-6.12.1.tar.xz",
+      "https://mirrors.20i.com/pub/qt.io/archive/qt/6.12/6.12.1/submodules/qtlanguageserver-everywhere-src-6.12.1.tar.xz",
+      "https://ftp.fau.de/qtproject/archive/qt/6.12/6.12.1/submodules/qtlanguageserver-everywhere-src-6.12.1.tar.xz",
+      "https://mirror.accum.se/mirror/qt.io/qtproject/archive/qt/6.12/6.12.1/submodules/qtlanguageserver-everywhere-src-6.12.1.tar.xz"
+    ]
+  },
+  {
+    "name": "qtmultimedia-everywhere-src-6.12.1.tar.xz",
+    "url": "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtmultimedia-everywhere-src-6.12.1.tar.xz",
+    "sha256": "5a125bc2bede8c6512296e0f3204a9922741fd144fcae7d4a66b3c007bb125e3",
+    "mirrors": [
+      "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qtmultimedia-everywhere-src-6.12.1.tar.xz",
+      "https://mirrors.20i.com/pub/qt.io/archive/qt/6.12/6.12.1/submodules/qtmultimedia-everywhere-src-6.12.1.tar.xz",
+      "https://ftp.fau.de/qtproject/archive/qt/6.12/6.12.1/submodules/qtmultimedia-everywhere-src-6.12.1.tar.xz",
+      "https://mirror.accum.se/mirror/qt.io/qtproject/archive/qt/6.12/6.12.1/submodules/qtmultimedia-everywhere-src-6.12.1.tar.xz"
+    ]
+  },
+  {
+    "name": "qtshadertools-everywhere-src-6.12.1.tar.xz",
+    "url": "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtshadertools-everywhere-src-6.12.1.tar.xz",
+    "sha256": "f8c5b9c91eca0927198918c537d1b4d515f96dc9a3b178a88a1ff1d2f85c7877",
+    "mirrors": [
+      "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qtshadertools-everywhere-src-6.12.1.tar.xz",
+      "https://mirrors.20i.com/pub/qt.io/archive/qt/6.12/6.12.1/submodules/qtshadertools-everywhere-src-6.12.1.tar.xz",
+      "https://ftp.fau.de/qtproject/archive/qt/6.12/6.12.1/submodules/qtshadertools-everywhere-src-6.12.1.tar.xz",
+      "https://mirror.accum.se/mirror/qt.io/qtproject/archive/qt/6.12/6.12.1/submodules/qtshadertools-everywhere-src-6.12.1.tar.xz"
+    ]
+  },
+  {
+    "name": "qtsvg-everywhere-src-6.12.1.tar.xz",
+    "url": "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtsvg-everywhere-src-6.12.1.tar.xz",
+    "sha256": "6a7157a9a0556a129ae6582c7fbe57a0d6c0b83083cfcbd38d5d4a93b30c46e1",
+    "mirrors": [
+      "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qtsvg-everywhere-src-6.12.1.tar.xz",
+      "https://mirrors.20i.com/pub/qt.io/archive/qt/6.12/6.12.1/submodules/qtsvg-everywhere-src-6.12.1.tar.xz",
+      "https://ftp.fau.de/qtproject/archive/qt/6.12/6.12.1/submodules/qtsvg-everywhere-src-6.12.1.tar.xz",
+      "https://mirror.accum.se/mirror/qt.io/qtproject/archive/qt/6.12/6.12.1/submodules/qtsvg-everywhere-src-6.12.1.tar.xz"
+    ]
+  },
+  {
+    "name": "qttools-everywhere-src-6.12.1.tar.xz",
+    "url": "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qttools-everywhere-src-6.12.1.tar.xz",
+    "sha256": "0d3d1a7eba32d1477f36211fb527c2c75f60cb10f3ddc41fdb804fd94147b640",
+    "mirrors": [
+      "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qttools-everywhere-src-6.12.1.tar.xz",
+      "https://mirrors.20i.com/pub/qt.io/archive/qt/6.12/6.12.1/submodules/qttools-everywhere-src-6.12.1.tar.xz",
+      "https://ftp.fau.de/qtproject/archive/qt/6.12/6.12.1/submodules/qttools-everywhere-src-6.12.1.tar.xz",
+      "https://mirror.accum.se/mirror/qt.io/qtproject/archive/qt/6.12/6.12.1/submodules/qttools-everywhere-src-6.12.1.tar.xz"
+    ]
+  },
+  {
+    "name": "qttranslations-everywhere-src-6.12.1.tar.xz",
+    "url": "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qttranslations-everywhere-src-6.12.1.tar.xz",
+    "sha256": "5d537a0b849df9a0586fb20435ce232bc3e21e95025134f6ea8f5cc19622158a",
+    "mirrors": [
+      "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qttranslations-everywhere-src-6.12.1.tar.xz",
+      "https://mirrors.20i.com/pub/qt.io/archive/qt/6.12/6.12.1/submodules/qttranslations-everywhere-src-6.12.1.tar.xz",
+      "https://ftp.fau.de/qtproject/archive/qt/6.12/6.12.1/submodules/qttranslations-everywhere-src-6.12.1.tar.xz",
+      "https://mirror.accum.se/mirror/qt.io/qtproject/archive/qt/6.12/6.12.1/submodules/qttranslations-everywhere-src-6.12.1.tar.xz"
+    ]
+  },
+  {
+    "name": "vendor-amf-headers-AMF-headers-v1.5.3.tar.gz",
+    "url": "https://github.com/GPUOpen-LibrariesAndSDKs/AMF/releases/download/v1.5.3/AMF-headers-v1.5.3.tar.gz",
+    "sha256": "0f521ad98041f8001147cded4a660127f18b1c27a801a5cd691bda1fa48381be"
+  },
+  {
+    "name": "vendor-bwlame-bwlame-4.1.0.tar.gz",
+    "url": "https://raw.githubusercontent.com/baigouy/PyFigures/8bcf1eef63b4b6c99514d6714e7cfd0fdf54fc3f/packaging/sources/bwlame-4.1.0.tar.gz",
+    "sha256": "f07647a8db7cf511cb6a82e69483bc3c1ad87355995a74193801029c368cb45c"
+  },
+  {
+    "name": "vendor-dav1d-dav1d-1.5.5.tar.bz2",
+    "url": "https://code.videolan.org/videolan/dav1d/-/archive/1.5.5/dav1d-1.5.5.tar.bz2",
+    "sha256": "afc5378daba30eafd11d7b4f0ec863270d7b175f38393a2e1e0ff76f3a45c8b9"
+  },
+  {
+    "name": "vendor-freetype-freetype-2.15.0.tar.xz",
+    "url": "https://download.savannah.gnu.org/releases/freetype/freetype-2.15.0.tar.xz",
+    "sha256": "93cd47eb719c325107f2d3cf087d06299e944c3b48a40b55537302304dea1dd5"
+  },
+  {
+    "name": "vendor-fribidi-fribidi-1.0.18.tar.xz",
+    "url": "https://github.com/fribidi/fribidi/releases/download/v1.0.18/fribidi-1.0.18.tar.xz",
+    "sha256": "1de5e8073d035388b71d0b2d452b1da1f8caeea8a7702997b401fe1b6250727f"
+  },
+  {
+    "name": "vendor-harfbuzz-harfbuzz-15.2.0.tar.xz",
+    "url": "https://github.com/harfbuzz/harfbuzz/releases/download/15.2.0/harfbuzz-15.2.0.tar.xz",
+    "sha256": "e2ec49090744383cdbe7df808c1cedaafba06a97be8dc4211fe546ba585f12cb"
+  },
+  {
+    "name": "vendor-libass-libass-0.17.5.tar.xz",
+    "url": "https://github.com/libass/libass/releases/download/0.17.5/libass-0.17.5.tar.xz",
+    "sha256": "2dca25c0e0c837ddf00b52011b3f82cac1e4ddd3ad018227806b0c2288864acc"
+  },
+  {
+    "name": "vendor-libsvtav1-SVT-AV1-v4.3.0.tar.bz2",
+    "url": "https://gitlab.com/AOMediaCodec/SVT-AV1/-/archive/v4.3.0/SVT-AV1-v4.3.0.tar.bz2",
+    "sha256": "9223ce06e6172ad41357ed23b3b00f036e03794b86b0e20ea9ccb3f648b8955d"
+  },
+  {
+    "name": "vendor-libunibreak-libunibreak-8.0.1.tar.gz",
+    "url": "https://github.com/adah1972/libunibreak/releases/download/libunibreak_8_0_1/libunibreak-8.0.1.tar.gz",
+    "sha256": "ac0dcc96c395bc86ff7f86f6b91d8b45bc8c39db775f3f1e73f947a11520737b"
+  },
+  {
+    "name": "vendor-libvmaf-vmaf-3.2.1.tar.gz",
+    "url": "https://github.com/Netflix/vmaf/archive/refs/tags/v3.2.1.tar.gz",
+    "sha256": "5df7386911bc15fd1ca783132528748d219768ae4fc5f8e0b61184f041648092"
+  },
+  {
+    "name": "vendor-libvpl-v2.17.0.tar.gz",
+    "url": "https://github.com/intel/libvpl/archive/refs/tags/v2.17.0.tar.gz",
+    "sha256": "4de3e2faf1e8307fb282e4a43f443191810f6a6b0a484fffa7995ba1c814c6ec"
+  },
+  {
+    "name": "vendor-nasm-nasm-3.02.tar.xz",
+    "url": "https://www.nasm.us/pub/nasm/releasebuilds/3.02/nasm-3.02.tar.xz",
+    "sha256": "87336eba53b4acfe917424ab5d500d2b0054d9f5148d35c2273ccf2cfb712f0d"
+  },
+  {
+    "name": "vendor-nv-codec-headers-n13.0.19.1.tar.gz",
+    "url": "https://github.com/FFmpeg/nv-codec-headers/archive/refs/tags/n13.0.19.1.tar.gz",
+    "sha256": "c293161bd92dac53f2f8fab08abcd4f96773c3644a57b23c2260b4be2311ab2f"
+  },
+  {
+    "name": "vendor-opus-opus-1.6.1.tar.gz",
+    "url": "https://downloads.xiph.org/releases/opus/opus-1.6.1.tar.gz",
+    "sha256": "6ffcb593207be92584df15b32466ed64bbec99109f007c82205f0194572411a1"
+  },
+  {
+    "name": "vendor-vpx-vpx-1.17.0.tar.gz",
+    "url": "https://github.com/webmproject/libvpx/archive/refs/tags/v1.17.0.tar.gz",
+    "sha256": "1020f184046187baa2985dbde38e0691f49c44088bca7a1842b0236c6081dc0a"
+  },
+  {
+    "name": "vendor-webp-webp-1.6.0.tar.gz",
+    "url": "https://github.com/webmproject/libwebp/archive/refs/tags/v1.6.0.tar.gz",
+    "sha256": "93a852c2b3efafee3723efd4636de855b46f9fe1efddd607e1f42f60fc8f2136"
+  },
+  {
+    "name": "vendor-x264-x264-0480cb05fa188d37ae87e8f4fd8f1aea3711f7ee.tar.bz2",
+    "url": "https://code.videolan.org/videolan/x264/-/archive/0480cb05fa188d37ae87e8f4fd8f1aea3711f7ee/x264-0480cb05fa188d37ae87e8f4fd8f1aea3711f7ee.tar.bz2",
+    "sha256": "f05c59f2e83d494c36307025dca2d3afc6b4d185f3a3453d06cc4fecd7094057"
+  },
+  {
+    "name": "vendor-x265-x265_4.3.tar.gz",
+    "url": "https://github.com/Multicorewareinc/x265/releases/download/4.3/x265_4.3.tar.gz",
+    "sha256": "83c53e4c8bbb8f1e33ed59e10a7d621d1d7801ca853910c3eb41f038b8ffb121"
+  },
+  {
+    "name": "zlib-1.3.1.tar.gz",
+    "url": "https://zlib.net/fossils/zlib-1.3.1.tar.gz",
+    "sha256": "9a93b2b7dfdac77ceba5a558a580e74667dd6fede4585b91eefb60f03b72df23"
+  },
+  {
+    "name": "zlib-1.4.tar.gz",
+    "url": "https://zlib.net/fossils/zlib-1.4.tar.gz",
+    "sha256": "02dd159783677a749c04adbdd02b55b8a2bcc7e054f51b76b549199a916ad584"
+  }
+]

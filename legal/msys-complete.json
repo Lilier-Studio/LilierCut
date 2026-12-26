@@ -1,0 +1,116 @@
+{
+  "libstdc++-6-5c01b80734d44988f72668507b9028e0.dll": {
+    "msys_url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-libstdc%2B%2B-16.2.0-7-any.pkg.tar.zst",
+    "package_sha256": "578db695632bdb5bafd716958c4caa62560f3de2633680b258ae6f684201276d",
+    "original": "mingw64/bin/libstdc++-6.dll",
+    "msys_vs_av_build": {
+      "a": "d5f362b6956185e24af7c710ae9ed794af92ffa325e50a165c26a1a31f35d694",
+      "b": "a4b226a31c5cb0619b03e022af5458555239e51b2d8de609daa53fe113e7a1e5",
+      "all_sections_equal": true,
+      "equal_sections": [
+        ".text",
+        ".data",
+        ".rdata",
+        ".pdata",
+        ".xdata",
+        ".bss",
+        ".edata",
+        ".idata",
+        ".tls",
+        ".reloc"
+      ],
+      "different_sections": []
+    }
+  },
+  "libgcc_s_seh-1-52bbf827c72889c7a9558ca412395cee.dll": {
+    "msys_url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-libgcc-16.2.0-7-any.pkg.tar.zst",
+    "package_sha256": "6d1311b397ba33be542fd46bae3de60338bfd967e95e221847f01269e98983b8",
+    "original": "mingw64/bin/libgcc_s_seh-1.dll",
+    "msys_vs_av_build": {
+      "a": "3776dae2a0a196651bc9a5f3e79cfdebcf7a63c7ac522a9b2f9b1604996e1e1b",
+      "b": "7bb5ff046f51ed7d6a1752ccae8539b06a0242f0f9e6f8c082ced532eba156e7",
+      "all_sections_equal": true,
+      "equal_sections": [
+        ".text",
+        ".data",
+        ".rdata",
+        ".pdata",
+        ".xdata",
+        ".bss",
+        ".edata",
+        ".idata",
+        ".reloc"
+      ],
+      "different_sections": []
+    }
+  },
+  "libiconv-2-7804f97767ef6038d70778b837971b2a.dll": {
+    "msys_url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-libiconv-1.19.1-1-any.pkg.tar.zst",
+    "package_sha256": "50e915aa36fdbe6c84acc8954e939275609ba051cdb4eeeff3884453c28efde0",
+    "original": "mingw64/bin/libiconv-2.dll",
+    "msys_vs_av_build": {
+      "a": "587bd8c780e89f5d834c251accc6053f479713184c433e0f1bab898ee0aa3751",
+      "b": "7804f97767ef6038d70778b837971b2aa80c0bc043950b4bf6d9197b35774328",
+      "all_sections_equal": true,
+      "equal_sections": [
+        ".text",
+        ".data",
+        ".rdata",
+        ".pdata",
+        ".xdata",
+        ".bss",
+        ".edata",
+        ".idata",
+        ".rsrc",
+        ".reloc"
+      ],
+      "different_sections": []
+    }
+  },
+  "libwinpthread-1-2563ec9690e91111d7b5d9db5f397727.dll": {
+    "msys_url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-libwinpthread-14.0.0.r598.ge3d18511f-1-any.pkg.tar.zst",
+    "package_sha256": "942a62a3ecafbb4f5a80016685a0e3002a8de903012eed49c213e4f5b693668a",
+    "original": "mingw64/bin/libwinpthread-1.dll",
+    "msys_vs_av_build": {
+      "a": "98a4fea591385952cad1c532f4a92606358630976e9ede5fcf115ab945305a09",
+      "b": "2563ec9690e91111d7b5d9db5f3977273b2f2f2f9ac383bb5dd7eb658275fcb4",
+      "all_sections_equal": true,
+      "equal_sections": [
+        ".text",
+        ".data",
+        ".rdata",
+        ".pdata",
+        ".xdata",
+        ".bss",
+        ".edata",
+        ".idata",
+        ".rsrc",
+        ".reloc"
+      ],
+      "different_sections": []
+    }
+  },
+  "libz-1-5652c521083567dd5806967f6a916539.dll": {
+    "msys_url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-zlib-1.4-2-any.pkg.tar.zst",
+    "package_sha256": "2a065fb3311d6c08bd2c7431a092b912ade08a83954474e06ea4eb0479d908cd",
+    "original": "mingw64/bin/libz-1.dll",
+    "msys_vs_av_build": {
+      "a": "b82cab3e02b60e664c19eb3459f6e6ca7f6165a727bbb18f48dee0474b42a920",
+      "b": "5652c521083567dd5806967f6a916539b9cc2c6a8605270b164c59fafcc9b6f2",
+      "all_sections_equal": true,
+      "equal_sections": [
+        ".text",
+        ".data",
+        ".rdata",
+        ".pdata",
+        ".xdata",
+        ".bss",
+        ".edata",
+        ".idata",
+        ".rsrc",
+        ".reloc"
+      ],
+      "different_sections": []
+    }
+  }
+}

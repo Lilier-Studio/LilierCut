@@ -1,0 +1,16 @@
+.lab/
+/assets/launch/*
+!/assets/launch/portrait.jpg
+.venv/
+.runtime/
+__pycache__/
+*.lilier
+*.lilierfx
+*.otio
+*.mp4
+*.env
+*.log
+dist/
+build/
+*.spec
+.ruff_cache/

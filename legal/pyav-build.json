@@ -1,0 +1,168 @@
+{
+  "url": "https://github.com/PyAV-Org/pyav-ffmpeg/releases/download/9.1-2/ffmpeg-windows-x86_64.tar.gz",
+  "sha256": "955d0c0c90d60f57909252b73d8b27b7174d4d154257d30d49206c6730700a65",
+  "dll": {
+    "bin/avcodec-63.dll": {
+      "sha256": "c9b605fafaa5f81c47f9136aa9783d6c8467c4a48e3c86a587370d4fdab206f2",
+      "text_sha256": "6b6d8ad936e6c413cdf41bf091bcd7622a81d06b50a855f6bf24c223c2da861f",
+      "wheel_filename": "avcodec-63-251c7aada62e1dd0afeb0443db3533af.dll",
+      "identical": false
+    },
+    "bin/avdevice-63.dll": {
+      "sha256": "f8d83a2f0baec96c44a0ea2d19977d69c1fa3826c1037977ec3454073daafdde",
+      "text_sha256": "947b21f29eff54039a8cec9977175e205af64f7d8d7e1799e308752a634f749f",
+      "wheel_filename": "avdevice-63-e8a23dc28ecec7c13f392ee94eea143e.dll",
+      "identical": false
+    },
+    "bin/avfilter-12.dll": {
+      "sha256": "0e9ad7b4e0e8d06c56db05441f5e02479fe31a6ced98a5e459360e03efd29c27",
+      "text_sha256": "a666e5d0fbd7d6f64bfc50932438da74d7a05ae754166e060e15874abd03a887",
+      "wheel_filename": "avfilter-12-1333108996337a07e804cb9c80d8e2b2.dll",
+      "identical": false
+    },
+    "bin/avformat-63.dll": {
+      "sha256": "05c2cb361f0b46d22c1a5061abc1f40f16a081f0ae10c5bb886375632114bc80",
+      "text_sha256": "1c9486a4ee1750556c08a01559f6320028e379956ee81704df190483d28a4fc6",
+      "wheel_filename": "avformat-63-75f9cc2cce28377129c69547aedfd9e7.dll",
+      "identical": false
+    },
+    "bin/avutil-61.dll": {
+      "sha256": "68363d6b14b9a19dbd78646c34bc7171d8b7072aac64727284d950904404a6e3",
+      "text_sha256": "5aa2b9ec0f02d4885832983edd72d152f7407a8528897d844ee5a7cd32954d83",
+      "wheel_filename": "avutil-61-d8393545a3386f1ec403fd360938bbc2.dll",
+      "identical": false
+    },
+    "bin/libSvtAv1Enc.dll": {
+      "sha256": "799656d927b95334753e70f40f8de9f60446de940de9632989d8b87dc3d1ba7c",
+      "text_sha256": "8468c510e58797ff6a052ce76971a06efb034dfb8b53f3e1661db347f11d483a",
+      "wheel_filename": "libSvtAv1Enc-799656d927b95334753e70f40f8de9f6.dll",
+      "identical": true
+    },
+    "bin/libdav1d.dll": {
+      "sha256": "24f1241a0ee54d2000b3110fbbd7f0fa1d6360c478b47b2d6fc3380bc7a58cb1",
+      "text_sha256": "db0702274bc7d3098438e6cbbbd53a82302a8e2df81fe3ea6212de84aefd98b0",
+      "wheel_filename": "libdav1d-24f1241a0ee54d2000b3110fbbd7f0fa.dll",
+      "identical": true
+    },
+    "bin/libfreetype.dll": {
+      "sha256": "89a3dcc5a78de2c8fe336149957b28d23d3b651b56ee9649711cacf30241edfc",
+      "text_sha256": "bae1d8082028854a7cce21b3d1cdc37a801db000fe41c68df0176bc50d243a90",
+      "wheel_filename": "libfreetype-89a3dcc5a78de2c8fe336149957b28d2.dll",
+      "identical": true
+    },
+    "bin/libfribidi-0.dll": {
+      "sha256": "ea97fc562b20d7e86ef1f5da42eb4d5ade58d4091cd663aaede24624da66810a",
+      "text_sha256": "86e015e43a4f4d4041a19fe7dfc5b4abdd610736becdc6870ed15ffb26f89e64",
+      "wheel_filename": "libfribidi-0-ea97fc562b20d7e86ef1f5da42eb4d5a.dll",
+      "identical": true
+    },
+    "bin/libgcc_s_seh-1.dll": {
+      "sha256": "7bb5ff046f51ed7d6a1752ccae8539b06a0242f0f9e6f8c082ced532eba156e7",
+      "text_sha256": "af94099c2ce8c4f46f8c24f3f0cd1c6c40bfb4742cc3df0536105f6584051dd2",
+      "wheel_filename": "libgcc_s_seh-1-52bbf827c72889c7a9558ca412395cee.dll",
+      "identical": false
+    },
+    "bin/libharfbuzz-0.dll": {
+      "sha256": "68e72c476640ab260d874bf59b055ed688dec86fe393697e298c478588249cac",
+      "text_sha256": "ca9dec6eb54a60ac0ee8b8a184d87c5315f235f519500d7c59b256bf4a95a408",
+      "wheel_filename": "libharfbuzz-0-7ec9b2bd025f55e8d59421e83c169737.dll",
+      "identical": false
+    },
+    "bin/libiconv-2.dll": {
+      "sha256": "7804f97767ef6038d70778b837971b2aa80c0bc043950b4bf6d9197b35774328",
+      "text_sha256": "252face16b22e7eba0ef0fd11f236e06da218431589574d875ebcf68b5982d4e",
+      "wheel_filename": "libiconv-2-7804f97767ef6038d70778b837971b2a.dll",
+      "identical": true
+    },
+    "bin/libopus-0.dll": {
+      "sha256": "c2bd8d81f45bd5e3c5a21a9271c4ffdb70e22ff08e2d9bc5028b98575392f871",
+      "text_sha256": "bb0be47163ef9a08ad63dd668762484309bfb6ce987fc752773d26b8b0de222d",
+      "wheel_filename": "libopus-0-c2bd8d81f45bd5e3c5a21a9271c4ffdb.dll",
+      "identical": true
+    },
+    "bin/libsharpyuv.dll": {
+      "sha256": "4ab8c1a64b3188706ce380d1516ddd28be7c15e8435d4c90dad424826ab3f255",
+      "text_sha256": "3846a4467c9f5875da400eb36224a699a9f41f92f2675d7c2a05f56cddec49f2",
+      "wheel_filename": "libsharpyuv-4ab8c1a64b3188706ce380d1516ddd28.dll",
+      "identical": true
+    },
+    "bin/libstdc++-6.dll": {
+      "sha256": "a4b226a31c5cb0619b03e022af5458555239e51b2d8de609daa53fe113e7a1e5",
+      "text_sha256": "df3fa6d96fb8bebcf456c46e2d3cec77325e8cd714dc39a5fe649eeb42fcaf08",
+      "wheel_filename": "libstdc++-6-5c01b80734d44988f72668507b9028e0.dll",
+      "identical": false
+    },
+    "bin/libunibreak-8.dll": {
+      "sha256": "bebba5d07f24484fd1af3ba9061a67eaf83ab159644fe00f9373239d95e36848",
+      "text_sha256": "195985d229cb95fe72bc87ea2e28671bd95653f08a259272d54c9956a6b72d0a",
+      "wheel_filename": "libunibreak-8-bebba5d07f24484fd1af3ba9061a67ea.dll",
+      "identical": true
+    },
+    "bin/libvmaf.dll": {
+      "sha256": "940fa3f19bb1b897165981438008f9121f02cac568797f95e9b50963cb333f11",
+      "text_sha256": "f7fd606e32e7c066b35ac4b47bc75891fcba2eca297bb387f5a7b8064b495450",
+      "wheel_filename": "libvmaf-00fba204674ee3eb82dbe0d97207c926.dll",
+      "identical": false
+    },
+    "bin/libvpl.dll": {
+      "sha256": "4473479678cc714a0c18e75c1eb13cb91d27bc7fdcda53cdaba19cb5c47ec0e2",
+      "text_sha256": "8ddf0a150dc503d4c3644cfa537cdad1274d317bee056a65b6d734b924c2e8e8",
+      "wheel_filename": "libvpl-e594364518723c8a3e1e742d72784995.dll",
+      "identical": false
+    },
+    "bin/libvpx-1.dll": {
+      "sha256": "186a566a2189af47977e9b795051493371b98f38dcc3e73148eb420bb1a6eff8",
+      "text_sha256": "ccb5f105750e1f349bdfd9847296276c8b01a97269bafe891be2792b518d757e",
+      "wheel_filename": "libvpx-1-2d59c8afe47c0100cca97440eadef2ba.dll",
+      "identical": false
+    },
+    "bin/libwebp.dll": {
+      "sha256": "89be71cf46880662124fe4f7535852147b2bcb560a283de614dac7c29d2ffc1b",
+      "text_sha256": "6eee4846ed849ffdb9eaf7b9e3d7370bd320ed62bd0accd5aa235f4b1dee2f32",
+      "wheel_filename": "libwebp-9f913b3abc40788e9028d75fc2f96f4d.dll",
+      "identical": false
+    },
+    "bin/libwebpmux.dll": {
+      "sha256": "0b06713dfc9028b22507641ed66c70af3ca98e3825fe2fa79cfb7f815808dbad",
+      "text_sha256": "e1c19457dbaba258405ba0740a0093d43cd7cdc8891fd85f155cbc6fbc13a0c1",
+      "wheel_filename": "libwebpmux-6dc32796af1ede542ebcc707e76fc3ed.dll",
+      "identical": false
+    },
+    "bin/libwinpthread-1.dll": {
+      "sha256": "2563ec9690e91111d7b5d9db5f3977273b2f2f2f9ac383bb5dd7eb658275fcb4",
+      "text_sha256": "218837c52f1bbb8c847cd77b1eab8732739421645c867167148426f4f5c2685f",
+      "wheel_filename": "libwinpthread-1-2563ec9690e91111d7b5d9db5f397727.dll",
+      "identical": true
+    },
+    "bin/libx264-165.dll": {
+      "sha256": "c7e23393c28c2687d94852ea95e7737704eef47c104497b3e601b67b7dcdd0ef",
+      "text_sha256": "01401dcd76c8681d6d703a5d3c9a278504ded6e3416eb8f5243ee4a3c36fe4e6",
+      "wheel_filename": "libx264-165-c7e23393c28c2687d94852ea95e77377.dll",
+      "identical": true
+    },
+    "bin/libx265.dll": {
+      "sha256": "eb6004ff00df340679d152f991150fc4bef11e8d65a2fc4495686a96818c7100",
+      "text_sha256": "bbf0c9dcfdc598f095a8c82b7cf6dc3cef1ba552a96ce2e9b974b11b7d2ac832",
+      "wheel_filename": "libx265-b6ce589a9447a92f155b07deef386dbb.dll",
+      "identical": false
+    },
+    "bin/libz-1.dll": {
+      "sha256": "5652c521083567dd5806967f6a916539b9cc2c6a8605270b164c59fafcc9b6f2",
+      "text_sha256": "39f65af9da00d4abe3e474c4a0f64f2d051a28de03f7eaf7a540c0f842093a50",
+      "wheel_filename": "libz-1-5652c521083567dd5806967f6a916539.dll",
+      "identical": true
+    },
+    "bin/swresample-7.dll": {
+      "sha256": "171b2e727f6e895589a1f2dbb75dbdc359823bb03b0331d0bb20b32642a4cd4e",
+      "text_sha256": "6725d504586800147453fb8b3f5e4a2f7cab796c5d2245d421a95a21ee9146f5",
+      "wheel_filename": "swresample-7-2149a69dcc46352b585b3ab323279d76.dll",
+      "identical": false
+    },
+    "bin/swscale-10.dll": {
+      "sha256": "909738fc02f0ea4b8287afd5b2f5adfc2358f8dcb8b34727a520b44f2e241f2f",
+      "text_sha256": "093a3762cb257cb8e75227958d98fe71eec60e0d170617b8be0fe4dda39fc755",
+      "wheel_filename": "swscale-10-b473d540f4391023891690b1fac8d86d.dll",
+      "identical": false
+    }
+  }
+}
